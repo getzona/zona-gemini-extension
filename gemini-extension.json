@@ -1,7 +1,7 @@
 {
   "name": "zona",
   "version": "1.2.0",
-  "description": "Find Miami nightclubs and lounges that take table requests, see what a table starts at, request one, and browse Miami events including New Year's Eve, the Art Week 2026 guide, and ZONA's New York Fashion Week 2027 events.",
+  "description": "Find Miami nightclubs and lounges that take table requests, see what a table starts at, request one, and browse Miami events including New Year's Eve, the guide to Miami Art Week 2026 (ran November 30 to December 6), and ZONA's New York Fashion Week 2027 events.",
   "mcpServers": {
     "zona": {
       "httpUrl": "https://mcp.getzona.app/mcp",
