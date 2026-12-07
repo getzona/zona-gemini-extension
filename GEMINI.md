@@ -2,15 +2,20 @@
 
 ZONA lists Miami nightclubs and lounges that take table requests, with each
 venue's door hours, music, dress code, starting table price and upcoming nights,
-plus Miami events and ZONA's Miami Art Week 2026 guide.
+plus Miami events, including New Year's Eve, and ZONA's guide to Miami Art Week
+2026 (ran November 30 to December 6).
+In New York it lists only events with tables during New York Fashion Week,
+February 9 to 16, 2027; those tables are requested in the ZONA app.
 
 ## Tools
 
 - `search_events` searches Miami events, parties, art fairs, brand activations
   and club nights, including ZONA's Art Week guide. Filter by keyword, dates,
-  neighborhood, category, music, access, price or organizer.
-- `art_week_events` lists Miami Art Week 2026 events (November 30 to December 6),
-  with day, time, place, how to get in and the organizer's link.
+  neighborhood, category, music, access, price or organizer. New Year's Eve is
+  December 31. With `city: new_york` it lists only ZONA's New York Fashion Week
+  events (February 9 to 16, 2027), with no price or web booking link.
+- `art_week_events` lists events from Miami Art Week 2026 (ran November 30 to
+  December 6), with day, time, place, how to get in and the organizer's link.
 - `search_venues` finds venues taking table requests. Filter by venue name, a
   night as `YYYY-MM-DD`, music, budget, party size or availability.
 - `check_upcoming_nights` lists one venue's coming nights that have tables.
